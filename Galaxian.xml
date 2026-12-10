@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <!-- device tree -->
+    <project
+        name="samakshkambxj/device_nothing_Galaxian"
+        path="device/nothing/Galaxian"
+        remote="github"
+        revision="lineage-24.0" />
+
+    <!-- prebuilt kernel -->
+     <project
+        name="samakshkambxj/device_nothing_Galaxian-kernel"
+        path="device/nothing/Tetris"
+        remote="github"
+        revision="origin-kernel" />
+
+     <!-- vendor tree -->
+    <project
+        name="samakshkambxj/proprietary_vendor_nothing_Galaxian"
+        path="vendor/nothing/Galaxian"
+        remote="github"
+        revision="lineage-24.0" />
+
+    <!-- hardware mediatek -->
+    <project
+        name="samakshkambxj/hardware_mediatek"
+        path="hardware/mediatek"
+        remote="github"
+        revision="lineage-24.0" />
+
+    <!-- hardware dolby -->
+    <project
+        name="samakshkambxj/hardware_dolby"
+        path="hardware/dolby"
+        remote="github"
+        revision="17" />
+
+    <!-- mediatek sepolicy -->
+    <project
+        name="Andreyka445/device_mediatek_sepolicy_vndr"
+        path="device/mediatek/sepolicy_vndr"
+        remote="github"
+        revision="lineage-24.0" />
+
+</manifest>
