@@ -1,23 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
+    <!-- Kleaf kernel 6.1 platform -->
+    <include name="snippets/kernel-6.1.xml" />
+    <remove-project name="kernel/common" />
+
     <!-- device tree -->
     <project
-        name="samakshkambxj/device_nothing_Galaxian"
+        name="zer0static/device_nothing_Galaxian"
         path="device/nothing/Galaxian"
         remote="github"
         revision="lineage-24.0" />
 
-    <!-- prebuilt kernel -->
-     <project
-        name="samakshkambxj/device_nothing_Galaxian-kernel"
-        path="device/nothing/Tetris"
-        remote="github"
-        revision="origin-kernel" />
-
-     <!-- vendor tree -->
+    <!-- kernel -->
     <project
-        name="samakshkambxj/proprietary_vendor_nothing_Galaxian"
+        name="zer0static/Origin-Kernel"
+        path="kernel/platform/kernel-6.1/common"
+        remote="github"
+        revision="lineage-24.0"
+        clone-depth="1" />
+
+    <!-- kernel device modules -->
+    <project
+        name="zer0static/android_kernel_device_modules_6.1_nothing_mt6878"
+        path="kernel/platform/kernel-6.1/vendor/nothing/mt6878-device-modules"
+        remote="github"
+        revision="lineage-24.0"
+        clone-depth="1" />
+
+    <!-- kernel modules -->
+    <project
+        name="zer0static/android_kernel_modules_nothing_mt6878"
+        path="kernel/platform/kernel-6.1/vendor/nothing/mt6878-modules"
+        remote="github"
+        revision="lineage-24.0"
+        clone-depth="1" />
+
+    <!-- vendor tree -->
+    <project
+        name="zer0static/proprietary_vendor_nothing_Galaxian"
         path="vendor/nothing/Galaxian"
         remote="github"
         revision="lineage-24.0" />

@@ -11,8 +11,8 @@ Personal AOSP manifest for Samaksh
 ```
 mkdir -p .repo/local_manifests
 
-curl -L https://raw.githubusercontent.com/samakshkambxj/local_manifest/main/Galaxian.xml \
--o .repo/local_manifests/Tetris.xml
+curl -L https://raw.githubusercontent.com/zer0static/local_manifest/main/Galaxian.xml \
+-o .repo/local_manifests/Galaxian.xml
 
-repo sync -c
+repo sync -c --no-tags --no-clone-bundle
 ```
